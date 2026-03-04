@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Online Othello</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Online Othello</h1>
+    <div id="meta"></div>
+    <div id="status"></div>
+    <div class="buttons">
+      <button id="reset">リセット（プレイヤーのみ）</button>
+      <button id="copy">部屋URLコピー</button>
+      <button id="hint">着手可能マス表示</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="board"></div>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
