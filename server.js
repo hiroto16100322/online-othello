@@ -1,3 +1,4 @@
+const path = require("path");
 const express = require("express");
 const http = require("http");
 const { Server } = require("socket.io");
@@ -11,6 +12,10 @@ const io = new Server(server, {
 
 app.use(express.static("public"));
 
+// 念のため / で index.html を返す（Cannot GET / 対策）
+app.get("/", (req, res) => {
+  res.sendFile(path.join(__dirname, "public", "index.html"));
+});
 const N = 8;
 const EMPTY = 0, BLACK = 1, WHITE = 2;
 
